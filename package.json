@@ -1,0 +1,15 @@
+{
+  "name": "2practice2sem",
+  "version": "1.0.0",
+  "description": "app for 2prectice",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
